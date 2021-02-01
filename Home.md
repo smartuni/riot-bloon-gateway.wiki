@@ -1,1 +1,1 @@
-e
+![](https://github.com/smartuni/riot-bloon-gateway/blob/master/docu/arch_components.png)
